@@ -19,7 +19,7 @@ A global method is a method that is callable directly on the lightquery object :
 µ.thisIsA_GlobalMethod();
 ```
 
-They are usually used as singular purpose operations (unlike [instance methods](#) that are really likely to be chained).
+They are usually used as singular purpose operations (unlike [instance methods](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff#instance-method) that are really likely to be chained).
 #### Instance method
 An instance method is a method that is only callable on a [`lightqueryObject`](#):
 ```javascript
