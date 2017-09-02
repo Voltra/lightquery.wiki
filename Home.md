@@ -2,6 +2,6 @@
 ![logo](https://github.com/Voltra/lightquery/blob/master/logo/logo.png)
 
 This is the summary page, here's the navigation fam:
-* [Random Important Stuff](#)
+* [Random Important Stuff](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff#random-important-stuff)
 * [Documentation](#)
 * [Tutorials](#)
