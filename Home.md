@@ -4,4 +4,4 @@
 This is the summary page, here's the navigation fam:
 * [Random Important Stuff](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff)
 * [Documentation](#)
-* [Tutorials](#)
+* [Tutorials](https://github.com/Voltra/lightquery/wiki/Tutorials)
