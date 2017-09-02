@@ -1,7 +1,7 @@
 **Navigation**
 * [Home](https://github.com/Voltra/lightquery/wiki)
     * [Random Important Stuff](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff)
-        * [Lightquery and aliases](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff#lightquery-and-aliases)
+        * [lightquery and aliases](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff#lightquery-and-aliases)
         * [immutableLightquery and why it is so important](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff#immutablelightquery-and-why-it-is-so-important)
         * [A bit of vocabulary](https://github.com/Voltra/lightquery/wiki/Random-Important-Stuff#a-bit-of-vocabulary)
     * [Documentation](#)
